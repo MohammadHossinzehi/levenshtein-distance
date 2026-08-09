@@ -1,0 +1,28 @@
+{
+  "name": "levenshtein-distance",
+  "version": "1.0.0",
+  "description": "Fast edit distance calculator with interactive visualization and multiple algorithm implementations",
+  "main": "src/levenshtein.js",
+  "scripts": {
+    "test": "node test/levenshtein.test.js",
+    "dev": "node src/cli.js",
+    "benchmark": "node benchmark/benchmark.js"
+  },
+  "keywords": [
+    "levenshtein",
+    "edit-distance",
+    "string-similarity",
+    "dynamic-programming",
+    "algorithm",
+    "visualization"
+  ],
+  "author": "Mohammad Hossinzehi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MohammadHossinzehi/levenshtein-distance.git"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
